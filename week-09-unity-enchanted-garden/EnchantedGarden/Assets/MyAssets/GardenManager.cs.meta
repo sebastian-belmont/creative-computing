@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 351e6896f518f85829629bb3dce31325
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - heartTree: {instanceID: 0}
+  - reward: {instanceID: 0}
+  - font: {fileID: 12800000, guid: 820fc50aa36dd0cfa88b8159ace61d31, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
